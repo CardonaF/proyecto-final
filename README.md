@@ -5,3 +5,8 @@ Jezze Jimenez
 Sofia Galviz
 Juan Jimenez
 Felipe Cardona
+
+
+Sobre el proyecto:
+
+Proyecto enfocado para hacer una deliciosa pizza
