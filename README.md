@@ -1,12 +1,12 @@
 # proyecto-final
 
-En este proyecto trabajaremos 4 estudiantes
-Jezze Jimenez
-Sofia Galviz
-Juan Jimenez
-Edwin Garcia
-Emmanuel Aguirre
-Felipe Cardona
+En este proyecto trabajaremos los siguientes estudiantes
+Jezze Jimenez,
+Sofia Galviz,
+Juan Jimenez,
+Edwin Garcia,
+Emmanuel Aguirre,
+Felipe Cardona.
 
 
 Sobre el proyecto:
