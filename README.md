@@ -4,6 +4,8 @@ En este proyecto trabajaremos 4 estudiantes
 Jezze Jimenez
 Sofia Galviz
 Juan Jimenez
+Edwin Garcia
+Emmanuel Aguirre
 Felipe Cardona
 
 
