@@ -22,3 +22,4 @@
  - Aceitunas negras o cebolla morada
  - Maiz dulce
  - Carnes o embutidos (Opcional)
+ - piña
